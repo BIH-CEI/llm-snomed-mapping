@@ -1,0 +1,13 @@
+name: llm_on_snomed-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - openpyxl
+  - python-docx
+  - jupyterlab
+  - ipykernel

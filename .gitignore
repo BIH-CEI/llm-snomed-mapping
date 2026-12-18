@@ -1,0 +1,18 @@
+# Generated outputs of llm_on_snomed.ipynb
+Figures/
+Tables/
+
+# macOS system files
+.DS_Store
+
+# Python environment
+.venv/
+
+# Excel lock files (created while a file is open)
+~$*
+
+# Master data (gold standard + raw LLM outputs)
+LLM_Data.xlsx
+
+# LLM output data (published later)
+Data/*.xlsx
